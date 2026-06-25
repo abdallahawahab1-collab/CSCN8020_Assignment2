@@ -1,0 +1,106 @@
+2026-06-25 11:22:31,914 | INFO | Assignment 2 execution started.
+2026-06-25 11:22:31,947 | INFO | Start training | experiment=Baseline alpha=0.1 epsilon=0.1 | alpha=0.1 | epsilon=0.1 | gamma=0.9 | episodes=1000
+2026-06-25 11:22:31,968 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=1/1000 | recent_avg_return=-497.00 | last_steps=200
+2026-06-25 11:22:32,658 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=100/1000 | recent_avg_return=-312.56 | last_steps=66
+2026-06-25 11:22:33,322 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=200/1000 | recent_avg_return=-227.87 | last_steps=66
+2026-06-25 11:22:34,240 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=300/1000 | recent_avg_return=-183.69 | last_steps=170
+2026-06-25 11:22:35,077 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=400/1000 | recent_avg_return=-122.07 | last_steps=32
+2026-06-25 11:22:36,242 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=500/1000 | recent_avg_return=-91.85 | last_steps=31
+2026-06-25 11:22:36,946 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=600/1000 | recent_avg_return=-64.55 | last_steps=11
+2026-06-25 11:22:37,496 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=700/1000 | recent_avg_return=-47.55 | last_steps=47
+2026-06-25 11:22:37,736 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=800/1000 | recent_avg_return=-28.81 | last_steps=13
+2026-06-25 11:22:38,102 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=900/1000 | recent_avg_return=-25.56 | last_steps=61
+2026-06-25 11:22:38,390 | INFO | Progress | experiment=Baseline alpha=0.1 epsilon=0.1 | episode=1000/1000 | recent_avg_return=-13.25 | last_steps=16
+2026-06-25 11:22:38,405 | INFO | Training complete | experiment=Baseline alpha=0.1 epsilon=0.1 | avg_return=-111.78 | avg_steps=89.08 | total_steps=89084
+2026-06-25 11:22:38,405 | INFO | Start evaluation | experiment=Baseline alpha=0.1 epsilon=0.1
+2026-06-25 11:22:38,657 | INFO | Evaluation complete | experiment=Baseline alpha=0.1 epsilon=0.1 | evaluation_reward=-94.77 | evaluation_steps=105.27 | success_rate=0.50
+2026-06-25 11:22:44,635 | INFO | Start training | experiment=Learning rate alpha=0.01 | alpha=0.01 | epsilon=0.1 | gamma=0.9 | episodes=1000
+2026-06-25 11:22:44,651 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=1/1000 | recent_avg_return=-497.00 | last_steps=200
+2026-06-25 11:22:45,860 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=100/1000 | recent_avg_return=-319.31 | last_steps=200
+2026-06-25 11:22:47,411 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=200/1000 | recent_avg_return=-270.45 | last_steps=200
+2026-06-25 11:22:49,003 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=300/1000 | recent_avg_return=-266.21 | last_steps=200
+2026-06-25 11:22:50,582 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=400/1000 | recent_avg_return=-264.38 | last_steps=200
+2026-06-25 11:22:52,139 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=500/1000 | recent_avg_return=-257.02 | last_steps=200
+2026-06-25 11:22:53,603 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=600/1000 | recent_avg_return=-252.92 | last_steps=55
+2026-06-25 11:22:55,057 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=700/1000 | recent_avg_return=-244.53 | last_steps=200
+2026-06-25 11:22:56,473 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=800/1000 | recent_avg_return=-237.16 | last_steps=200
+2026-06-25 11:22:57,966 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=900/1000 | recent_avg_return=-237.54 | last_steps=200
+2026-06-25 11:22:59,587 | INFO | Progress | experiment=Learning rate alpha=0.01 | episode=1000/1000 | recent_avg_return=-227.61 | last_steps=200
+2026-06-25 11:22:59,592 | INFO | Training complete | experiment=Learning rate alpha=0.01 | avg_return=-257.71 | avg_steps=181.13 | total_steps=181135
+2026-06-25 11:22:59,592 | INFO | Start evaluation | experiment=Learning rate alpha=0.01
+2026-06-25 11:22:59,914 | INFO | Evaluation complete | experiment=Learning rate alpha=0.01 | evaluation_reward=-200.00 | evaluation_steps=200.00 | success_rate=0.00
+2026-06-25 11:23:03,609 | INFO | Start training | experiment=Learning rate alpha=0.001 | alpha=0.001 | epsilon=0.1 | gamma=0.9 | episodes=1000
+2026-06-25 11:23:03,626 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=1/1000 | recent_avg_return=-497.00 | last_steps=200
+2026-06-25 11:23:05,275 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=100/1000 | recent_avg_return=-321.66 | last_steps=200
+2026-06-25 11:23:06,921 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=200/1000 | recent_avg_return=-280.60 | last_steps=200
+2026-06-25 11:23:08,564 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=300/1000 | recent_avg_return=-274.53 | last_steps=44
+2026-06-25 11:23:10,203 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=400/1000 | recent_avg_return=-267.10 | last_steps=200
+2026-06-25 11:23:11,729 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=500/1000 | recent_avg_return=-264.70 | last_steps=200
+2026-06-25 11:23:13,317 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=600/1000 | recent_avg_return=-270.56 | last_steps=200
+2026-06-25 11:23:14,929 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=700/1000 | recent_avg_return=-270.06 | last_steps=200
+2026-06-25 11:23:16,583 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=800/1000 | recent_avg_return=-260.57 | last_steps=200
+2026-06-25 11:23:18,238 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=900/1000 | recent_avg_return=-273.63 | last_steps=200
+2026-06-25 11:23:19,817 | INFO | Progress | experiment=Learning rate alpha=0.001 | episode=1000/1000 | recent_avg_return=-261.81 | last_steps=200
+2026-06-25 11:23:19,821 | INFO | Training complete | experiment=Learning rate alpha=0.001 | avg_return=-274.52 | avg_steps=189.82 | total_steps=189823
+2026-06-25 11:23:19,822 | INFO | Start evaluation | experiment=Learning rate alpha=0.001
+2026-06-25 11:23:20,154 | INFO | Evaluation complete | experiment=Learning rate alpha=0.001 | evaluation_reward=-200.00 | evaluation_steps=200.00 | success_rate=0.00
+2026-06-25 11:23:23,524 | INFO | Start training | experiment=Learning rate alpha=0.2 | alpha=0.2 | epsilon=0.1 | gamma=0.9 | episodes=1000
+2026-06-25 11:23:23,542 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=1/1000 | recent_avg_return=-497.00 | last_steps=200
+2026-06-25 11:23:24,931 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=100/1000 | recent_avg_return=-299.36 | last_steps=32
+2026-06-25 11:23:26,080 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=200/1000 | recent_avg_return=-173.71 | last_steps=64
+2026-06-25 11:23:27,239 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=300/1000 | recent_avg_return=-99.34 | last_steps=27
+2026-06-25 11:23:27,893 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=400/1000 | recent_avg_return=-49.66 | last_steps=37
+2026-06-25 11:23:28,189 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=500/1000 | recent_avg_return=-21.51 | last_steps=25
+2026-06-25 11:23:28,432 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=600/1000 | recent_avg_return=-12.67 | last_steps=11
+2026-06-25 11:23:28,613 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=700/1000 | recent_avg_return=-5.58 | last_steps=26
+2026-06-25 11:23:28,788 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=800/1000 | recent_avg_return=-2.65 | last_steps=12
+2026-06-25 11:23:28,957 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=900/1000 | recent_avg_return=0.10 | last_steps=31
+2026-06-25 11:23:29,119 | INFO | Progress | experiment=Learning rate alpha=0.2 | episode=1000/1000 | recent_avg_return=-0.01 | last_steps=13
+2026-06-25 11:23:29,124 | INFO | Training complete | experiment=Learning rate alpha=0.2 | avg_return=-66.44 | avg_steps=58.02 | total_steps=58024
+2026-06-25 11:23:29,124 | INFO | Start evaluation | experiment=Learning rate alpha=0.2
+2026-06-25 11:23:29,230 | INFO | Evaluation complete | experiment=Learning rate alpha=0.2 | evaluation_reward=-32.67 | evaluation_steps=49.47 | success_rate=0.80
+2026-06-25 11:23:32,560 | INFO | Start training | experiment=Exploration epsilon=0.2 | alpha=0.1 | epsilon=0.2 | gamma=0.9 | episodes=1000
+2026-06-25 11:23:32,580 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=1/1000 | recent_avg_return=-560.00 | last_steps=200
+2026-06-25 11:23:34,268 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=100/1000 | recent_avg_return=-360.65 | last_steps=100
+2026-06-25 11:23:35,692 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=200/1000 | recent_avg_return=-263.87 | last_steps=200
+2026-06-25 11:23:36,801 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=300/1000 | recent_avg_return=-196.27 | last_steps=128
+2026-06-25 11:23:37,763 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=400/1000 | recent_avg_return=-153.16 | last_steps=98
+2026-06-25 11:23:38,542 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=500/1000 | recent_avg_return=-121.83 | last_steps=34
+2026-06-25 11:23:39,330 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=600/1000 | recent_avg_return=-95.76 | last_steps=72
+2026-06-25 11:23:39,869 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=700/1000 | recent_avg_return=-68.14 | last_steps=125
+2026-06-25 11:23:40,251 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=800/1000 | recent_avg_return=-49.88 | last_steps=16
+2026-06-25 11:23:40,619 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=900/1000 | recent_avg_return=-39.91 | last_steps=61
+2026-06-25 11:23:40,909 | INFO | Progress | experiment=Exploration epsilon=0.2 | episode=1000/1000 | recent_avg_return=-28.06 | last_steps=18
+2026-06-25 11:23:40,914 | INFO | Training complete | experiment=Exploration epsilon=0.2 | avg_return=-137.75 | avg_steps=92.69 | total_steps=92693
+2026-06-25 11:23:40,914 | INFO | Start evaluation | experiment=Exploration epsilon=0.2
+2026-06-25 11:23:41,105 | INFO | Evaluation complete | experiment=Exploration epsilon=0.2 | evaluation_reward=-87.93 | evaluation_steps=99.13 | success_rate=0.53
+2026-06-25 11:23:45,392 | INFO | Start training | experiment=Exploration epsilon=0.3 | alpha=0.1 | epsilon=0.3 | gamma=0.9 | episodes=1000
+2026-06-25 11:23:45,412 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=1/1000 | recent_avg_return=-632.00 | last_steps=200
+2026-06-25 11:23:47,026 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=100/1000 | recent_avg_return=-405.95 | last_steps=156
+2026-06-25 11:23:48,413 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=200/1000 | recent_avg_return=-309.80 | last_steps=200
+2026-06-25 11:23:49,578 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=300/1000 | recent_avg_return=-257.17 | last_steps=200
+2026-06-25 11:23:50,495 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=400/1000 | recent_avg_return=-198.51 | last_steps=200
+2026-06-25 11:23:51,220 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=500/1000 | recent_avg_return=-151.55 | last_steps=21
+2026-06-25 11:23:51,829 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=600/1000 | recent_avg_return=-125.30 | last_steps=9
+2026-06-25 11:23:52,342 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=700/1000 | recent_avg_return=-97.99 | last_steps=129
+2026-06-25 11:23:52,726 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=800/1000 | recent_avg_return=-67.13 | last_steps=24
+2026-06-25 11:23:53,099 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=900/1000 | recent_avg_return=-62.22 | last_steps=174
+2026-06-25 11:23:53,399 | INFO | Progress | experiment=Exploration epsilon=0.3 | episode=1000/1000 | recent_avg_return=-46.81 | last_steps=20
+2026-06-25 11:23:53,403 | INFO | Training complete | experiment=Exploration epsilon=0.3 | avg_return=-172.24 | avg_steps=98.12 | total_steps=98116
+2026-06-25 11:23:53,403 | INFO | Start evaluation | experiment=Exploration epsilon=0.3
+2026-06-25 11:23:53,575 | INFO | Evaluation complete | experiment=Exploration epsilon=0.3 | evaluation_reward=-94.83 | evaluation_steps=105.33 | success_rate=0.50
+2026-06-25 11:23:57,115 | INFO | Start training | experiment=Best combination alpha=0.2 epsilon=0.1 | alpha=0.2 | epsilon=0.1 | gamma=0.9 | episodes=1000
+2026-06-25 11:23:57,137 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=1/1000 | recent_avg_return=-497.00 | last_steps=200
+2026-06-25 11:23:58,593 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=100/1000 | recent_avg_return=-299.36 | last_steps=32
+2026-06-25 11:23:59,721 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=200/1000 | recent_avg_return=-173.71 | last_steps=64
+2026-06-25 11:24:00,468 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=300/1000 | recent_avg_return=-99.34 | last_steps=27
+2026-06-25 11:24:00,940 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=400/1000 | recent_avg_return=-49.66 | last_steps=37
+2026-06-25 11:24:01,228 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=500/1000 | recent_avg_return=-21.51 | last_steps=25
+2026-06-25 11:24:01,466 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=600/1000 | recent_avg_return=-12.67 | last_steps=11
+2026-06-25 11:24:01,661 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=700/1000 | recent_avg_return=-5.58 | last_steps=26
+2026-06-25 11:24:01,844 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=800/1000 | recent_avg_return=-2.65 | last_steps=12
+2026-06-25 11:24:02,021 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=900/1000 | recent_avg_return=0.10 | last_steps=31
+2026-06-25 11:24:02,179 | INFO | Progress | experiment=Best combination alpha=0.2 epsilon=0.1 | episode=1000/1000 | recent_avg_return=-0.01 | last_steps=13
+2026-06-25 11:24:02,183 | INFO | Training complete | experiment=Best combination alpha=0.2 epsilon=0.1 | avg_return=-66.44 | avg_steps=58.02 | total_steps=58024
+2026-06-25 11:24:02,184 | INFO | Start evaluation | experiment=Best combination alpha=0.2 epsilon=0.1
+2026-06-25 11:24:02,276 | INFO | Evaluation complete | experiment=Best combination alpha=0.2 epsilon=0.1 | evaluation_reward=-32.67 | evaluation_steps=49.47 | success_rate=0.80

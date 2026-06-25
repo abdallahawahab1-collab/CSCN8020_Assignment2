@@ -1,0 +1,8 @@
+experiment_name,alpha,epsilon,gamma,total_episodes,total_steps,average_return,last_500_average_return,average_steps,last_500_average_steps,evaluation_reward,evaluation_steps,success_rate,interpretation
+Learning rate alpha=0.2,0.2,0.1,0.9,1000,58024,-66.439,-4.162,58.024,19.582,-32.666666666666664,49.46666666666667,0.8,Weak or slow learning; hyperparameters likely limited effective policy improvement.
+Best combination alpha=0.2 epsilon=0.1,0.2,0.1,0.9,1000,58024,-66.439,-4.162,58.024,19.582,-32.666666666666664,49.46666666666667,0.8,Weak or slow learning; hyperparameters likely limited effective policy improvement.
+Exploration epsilon=0.2,0.1,0.2,0.9,1000,92693,-137.753,-56.35,92.693,48.766,-87.93333333333334,99.13333333333334,0.5333333333333333,Weak or slow learning; hyperparameters likely limited effective policy improvement.
+Baseline alpha=0.1 epsilon=0.1,0.1,0.1,0.9,1000,89084,-111.776,-35.944,89.084,43.018,-94.76666666666667,105.26666666666667,0.5,Weak or slow learning; hyperparameters likely limited effective policy improvement.
+Exploration epsilon=0.3,0.1,0.3,0.9,1000,98116,-172.243,-79.89,98.116,54.084,-94.83333333333333,105.33333333333333,0.5,Weak or slow learning; hyperparameters likely limited effective policy improvement.
+Learning rate alpha=0.01,0.01,0.1,0.9,1000,181135,-257.713,-239.952,181.135,175.77,-200.0,200.0,0.0,Weak or slow learning; hyperparameters likely limited effective policy improvement.
+Learning rate alpha=0.001,0.001,0.1,0.9,1000,189823,-274.522,-267.326,189.823,189.77,-200.0,200.0,0.0,Weak or slow learning; hyperparameters likely limited effective policy improvement.
